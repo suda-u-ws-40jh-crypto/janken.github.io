@@ -1,4 +1,4 @@
-export async const winLose = (button) => {
+export const winLose = async (button) => {
     const playerHand = button.value;
     const randomnumber = Math.floor(Math.random() * (2 + 1));
     let game = "";
