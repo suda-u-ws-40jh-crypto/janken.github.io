@@ -1,4 +1,10 @@
 export const winLose = async (button) => {
+    let computerHandImageFile = ("./images/waiting.png");
+    let playerHandImageFile = ("./images/waiting.png");
+    let playerHandImageArea = document.querySelector("#playerhand img");
+    let computerHandImageArea = document.querySelector("#computerhand img");
+    computerHandImageArea.src = computerHandImageFile;
+    playerHandImageArea.src = playerHandImageFile;
     const playerHand = button.value;
     const randomnumber = Math.floor(Math.random() * (2 + 1));
     let game = "";
@@ -42,12 +48,12 @@ export const winLose = async (button) => {
             game = "あいこ";
         }
     }
-    const computerHandImageFile = ("./images/" + computerHand + ".png");
-    const playerHandImageFile = ("./images/" + playerHand + ".png");
+    computerHandImageFile = ("./images/" + computerHand + ".png");
+    playerHandImageFile = ("./images/" + playerHand + ".png");
     await sleep(750);
     document.getElementById("resultArea").textContent = game;
-    const playerHandImageArea = document.querySelector("#playerhand img");
-    const computerHandImageArea = document.querySelector("#computerhand img");
+    playerHandImageArea = document.querySelector("#playerhand img");
+    computerHandImageArea = document.querySelector("#computerhand img");
     computerHandImageArea.src = computerHandImageFile;
     playerHandImageArea.src = playerHandImageFile;
 };
