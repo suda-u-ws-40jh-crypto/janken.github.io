@@ -9,7 +9,7 @@ export const winLose = async (button) => {
     const randomnumber = Math.floor(Math.random() * (2 + 1));
     const sleep = (ms) => {
         return new Promise(resolve => setTimeout(resolve, ms));
-    }
+    };
     let game = "";
     let computerHand = "";
     switch (randomnumber){
