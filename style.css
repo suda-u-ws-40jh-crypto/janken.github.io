@@ -15,11 +15,15 @@ html {
     justify-content: center;
     gap: 200px;
 }
-.winLoseArea {
+/*結果部分*/
+.winLoseArea,
+#computerhand {
     width: 200px;
     height: 200px;
     font-size: 20px;
     margin: 0 auto;
+}
+.winLoseArea {
     border: 2px solid blue;
 }
 .handresult {
