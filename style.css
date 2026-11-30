@@ -16,14 +16,11 @@ html {
     gap: 200px;
 }
 /*結果部分*/
-.winLoseArea,
-#computerhand {
+.winLoseArea {
     width: 200px;
     height: 200px;
     font-size: 20px;
     margin: 0 auto;
-}
-.winLoseArea {
     border: 2px solid blue;
 }
 .handresult {
