@@ -41,7 +41,6 @@ export const winLose = (button) => {
     }
     const computerHandImageFile = ("./images/" + computerHand + ".png");
     const playerHandImageFile = ("./images/" + playerHand + ".png");
-    await sleep(1000);
     document.getElementById("resultArea").textContent = game;
     const playerHandImageArea = document.querySelector("#playerhand img");
     const computerHandImageArea = document.querySelector("#computerhand img");
