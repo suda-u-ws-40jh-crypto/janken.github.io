@@ -1,4 +1,4 @@
-export const winLose = (button) => {
+export async const winLose = (button) => {
     const playerHand = button.value;
     const randomnumber = Math.floor(Math.random() * (2 + 1));
     let game = "";
@@ -41,6 +41,7 @@ export const winLose = (button) => {
     }
     const computerHandImageFile = ("./images/" + computerHand + ".png");
     const playerHandImageFile = ("./images/" + playerHand + ".png");
+    await sleep(750);
     document.getElementById("resultArea").textContent = game;
     const playerHandImageArea = document.querySelector("#playerhand img");
     const computerHandImageArea = document.querySelector("#computerhand img");
