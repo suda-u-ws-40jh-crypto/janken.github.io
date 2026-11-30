@@ -4,8 +4,8 @@ const sleep = (ms) => {
 export const winLose = async (button) => {
     let computerHandImageFile = ("./images/waiting.png");
     let playerHandImageFile = ("./images/waiting.png");
-    let playerHandImageArea = document.querySelector("#playerhand img");
-    let computerHandImageArea = document.querySelector("#computerhand img");
+    const playerHandImageArea = document.querySelector("#playerhand img");
+    const computerHandImageArea = document.querySelector("#computerhand img");
     computerHandImageArea.src = computerHandImageFile;
     playerHandImageArea.src = playerHandImageFile;
     const playerHand = button.value;
@@ -52,8 +52,6 @@ export const winLose = async (button) => {
     playerHandImageFile = ("./images/" + playerHand + ".png");
     await sleep(750);
     document.getElementById("resultArea").textContent = game;
-    playerHandImageArea = document.querySelector("#playerhand img");
-    computerHandImageArea = document.querySelector("#computerhand img");
     computerHandImageArea.src = computerHandImageFile;
     playerHandImageArea.src = playerHandImageFile;
 };
