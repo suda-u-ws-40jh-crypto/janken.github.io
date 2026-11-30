@@ -11,6 +11,7 @@ html {
 }
 .playerHand {
     display: flex;
+    margin: 10px 0px 10px 0px;
     justify-content: center;
     gap: 200px;
 }
@@ -25,8 +26,12 @@ html {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    gap: 2rem;
+    gap: 20px;
     border: 2px solid blue;
+}
+.handresult p {
+    border: 2px solid blue;
+    margin: 5px 0px 5px 0px;
 }
 .result p {
     font-size: 20px;
